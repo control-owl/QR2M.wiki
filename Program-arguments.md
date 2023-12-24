@@ -1,5 +1,3 @@
-## Arguments
-
 ### `-e, --esize`
 
 The argument sets the bit size of the entropy employed by the program.
