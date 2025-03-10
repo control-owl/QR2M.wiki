@@ -23,3 +23,19 @@ Raw data may contain some biases due to imperfections in the detection system. A
 ### Web API:
 
 ANU offers a public web API that allows users to access these quantum-generated random numbers in real time. You can request binary sequences, hexadecimal values, or even random integers through this API one per 2 minutes.
+
+---
+
+## More information
+
+[ANU QRNG Homepage](https://qrng.anu.edu.au/)
+
+### The technical details
+
+[Appl. Phys. Lett. 98, 231103 (2011)](https://pubs.aip.org/aip/apl/article-abstract/98/23/231103/340404/Real-time-demonstration-of-high-bitrate-quantum?redirectedFrom=fulltext)
+
+[Phys. Rev. Applied 3, 054004 (2015)](https://dx.doi.org/10.1103/PhysRevApplied.3.054004)
+
+---
+
+I just want to say that I have nothing to do with ANU, they are not sponsoring me nor I've ever been by them in University, but I wish all of that. Personally I am very interested in quantum entanglement, this is like instant teleporting information across space. Then I found for quantum internet. Ooh I wish I am there personally to help.
