@@ -38,4 +38,4 @@ ANU offers a public web API that allows users to access these quantum-generated 
 
 ---
 
-I just want to say that I have nothing to do with ANU, they are not sponsoring me nor I've ever been by them in University, but I wish all of that. Personally I am very interested in quantum entanglement, this is like instant teleporting information across space. Then I found for quantum internet. Ooh I wish I am there personally to help.
+I just want to clarify that I have no affiliation with ANU, they are not sponsoring me, nor have I ever been associated with them. However, I truly wish that were the case. Personally, I have a deep interest in quantum entanglement, which is somewhat like instantly teleporting information across space. Later, I discovered the concept of quantum internet as I was writing this app, and I can’t help but wish I could be there in person to contribute.
