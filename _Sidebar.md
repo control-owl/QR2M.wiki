@@ -4,7 +4,7 @@
 [Installation](https://github.com/control-owl/QR2M/wiki/Installation)
 
 
-ANU
+[ANU](https://github.com/control-owl/QR2M/wiki/ANU)
 
 
 Security
