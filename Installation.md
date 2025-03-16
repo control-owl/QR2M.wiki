@@ -6,9 +6,8 @@ To set up **QR2M** on your system, follow these steps:
 
 Ensure you have the following installed:
 
-1. **Rust** (latest stable version)
-2. **GTK4** development libraries
-
+1. **Rust**
+2. **GTK4, libadwaita, and pkg-config**
 
 ### 1. Rust
 
@@ -19,51 +18,50 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 ```
 Rust official documentation: [Rust-Lang.org](https://www.rust-lang.org/tools/install)
 
-
 #### Windows
 
 Please follow official Rust instructions: [Other-Installation-Methods](https://forge.rust-lang.org/infra/other-installation-methods.html)
 
-### 2. GTK4
+### 2. GTK4, libadwaita, and pkg-config
 
 #### On Debian-based systems (Ubuntu, Linux Mint, etc.)
 ```bash
-sudo apt install libgtk-4-dev
+sudo apt install libgtk-4-dev libadwaita-1-dev pkg-config
 ```
 
 #### On RPM-based systems (Fedora, Red Hat, CentOS, etc.)
 ```bash
-sudo dnf install gtk4-devel
+sudo dnf install gtk4-devel libadwaita-devel pkgconf-pkg-config
 ```
 
 #### Or for older systems using yum:
 ```bash
-sudo yum install gtk4-devel
+sudo yum install gtk4-devel libadwaita-devel pkgconf-pkg-config
 ```
 
 #### On Arch-based systems (Arch Linux, Manjaro, etc.)
 ```bash
-sudo pacman -S gtk4
+sudo pacman -S gtk4 libadwaita pkgconf
 ```
 
 #### On openSUSE
 ```bash
-sudo zypper install gtk4-devel
+sudo zypper install gtk4-devel libadwaita-devel pkgconf
 ```
 
 #### On macOS
 ```bash
-brew install gtk4
+brew install gtk4 libadwaita pkg-config
 ```
 
 #### On Windows
-Refer to the [GTK Windows Installation Guide](https://www.gtk.org/docs/installations/windows) for setting up GTK4.
+Refer to the [GTK Windows Installation Guide](https://www.gtk.org/docs/installations/windows) for setting up GTK4. libadwaita and pkg-config may require additional manual setup.
 
 ---
 
 ## Install QR2M
 
-Now, you have rust and gtk4 installed and you can proceed to install QR2M:
+Now that you have Rust, GTK4, libadwaita, and pkg-config installed, you can proceed to install QR2M:
 
 ### Clone the Repository
 
