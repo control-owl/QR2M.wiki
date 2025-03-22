@@ -72,8 +72,26 @@ cd QR2M
 
 ### Build the Project
 
+#### Build full version
 ```bash
 cargo build --release
+```
+
+#### Build without ANU
+
+- Disable ANU and remove all internet connections
+
+```bash
+cargo build --features anu
+```
+
+#### Build development version
+
+- This is only for testing and developing
+- Not recommended to use
+
+```bash
+cargo build --features dev
 ```
 
 ### Run the Application
