@@ -72,30 +72,47 @@ cd QR2M
 
 ### Build the Project
 
-#### Build full version
+#### Build Basic version
+
+- Disable ANU and QRNG
+
 ```bash
 cargo build --release
 ```
 
-#### Build without ANU
+#### Build Full version
 
-- Disable ANU and remove all internet connections
+- Enable ANU and QRNG
 
 ```bash
-cargo build --features anu
+cargo build --release --features full
 ```
 
-#### Build development version
+#### Build Development version
 
 - This is only for testing and developing
 - Not recommended to use
 
 ```bash
-cargo build --features dev
+cargo build --release --features dev
 ```
 
 ### Run the Application
 
+#### Basic
+
 ```bash
 cargo run --release
+```
+
+#### Full
+
+```bash
+cargo run --release --feature full
+```
+
+#### Dev
+
+```bash
+cargo run --release --feature dev
 ```
