@@ -1,1 +1,1 @@
-Copyright © 2023-2025 Control Owl
+CC-BY-NC-ND-4.0  [2023-2025]  Control Owl
