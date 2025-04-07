@@ -6,7 +6,7 @@ To give you some context, let me take you back to where it all began and walk yo
 
 My first encounter with crypto was in late 2009, back when Bitcoin was just a mysterious concept floating around [BitcoinTalk](https://bitcointalk.org/) forum. By 2010, I was already experimenting with a CPU miner and mining on Slush Pool. At the time, Bitcoin was practically worthless in Croatia, so I ended up deleting everything—a decision that still haunts me a little.
 
-Things changed in 2011 when I started to see the bigger picture. I began investing in miners because I realized Bitcoin’s potential went far beyond a geeky experiment. By July that year, I had five Antminer U3 ASIC Miners, each with a power of 63 GH/s. After some overclocking and fine-tuning, I managed to push that to around 360 GH/s. Those machines hummed away for over two years—spending the first year bouncing between different pools like PPS and PPLNS, and the second year dedicated purely to solo mining. Looking back, it was a crazy time, but also one of the most exciting chapters of my crypto journey.
+Things changed in 2015 when I started to see the bigger picture. I began investing in miners because I realized Bitcoin’s potential went far beyond a geeky experiment. By July that year, I had five Antminer U3 ASIC Miners, each with a power of 63 GH/s. After some overclocking and fine-tuning, I managed to push that to around 360 GH/s. Those machines hummed away for over two years—spending the first year bouncing between different pools like PPS and PPLNS, and the second year dedicated purely to solo mining. Looking back, it was a crazy time, but also one of the most exciting chapters of my crypto journey.
 
 ## The Rise of Altcoins
 
