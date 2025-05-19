@@ -72,9 +72,9 @@ cd QR2M
 
 ### Build the Project
 
-#### Build Basic version
+#### Build Offline version
 
-- Disable ANU and QRNG
+- Disable ANU, QRNG and internet access
 
 ```bash
 cargo build --release
@@ -99,7 +99,7 @@ cargo build --release --features dev
 
 ### Run the Application
 
-#### Basic
+#### Offline
 
 ```bash
 cargo run --release
